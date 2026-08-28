@@ -1,0 +1,6 @@
+{
+  "name": "KREASI GAME PJOK",
+  "description": "AI Generator Permainan Kreatif untuk Guru PJOK - Masukkan Kondisinya, AI Ciptakan Permainannya",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
